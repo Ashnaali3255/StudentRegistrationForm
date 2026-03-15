@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Registration</title>
+
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Student Registration Form</h1>
+
+<form id="studentForm">
+
+<div class="form-group">
+<label>Name</label>
+<input type="text" id="name" placeholder="Enter your name">
+</div>
+
+<div class="form-group">
+<label>Age</label>
+<input type="number" id="age" placeholder="Enter age">
+</div>
+
+<div class="form-group">
+<label>Email</label>
+<input type="email" id="email" placeholder="Enter email">
+</div>
+
+<div class="form-group">
+<label>Gender</label>
+
+<div class="radio-group">
+<label><input type="radio" name="gender" value="Male"> Male</label>
+<label><input type="radio" name="gender" value="Female"> Female</label>
+<label><input type="radio" name="gender" value="Not Prefer To Say"> Not Prefer To Say</label>
+</div>
+
+</div>
+
+<div class="form-group">
+
+<label>Courses</label>
+
+<div class="checkbox-group">
+
+<label><input type="checkbox" value="Web Technologies"> Web Technologies</label>
+<label><input type="checkbox" value="Human Computer Interaction"> Human Computer Interaction</label>
+<label><input type="checkbox" value="Digital Image Processing"> Digital Image Processing</label>
+<label><input type="checkbox" value="Statistics"> Statistics</label>
+<label><input type="checkbox" value="OOAD"> OOAD</label>
+
+</div>
+
+</div>
+
+<button type="submit">Register Student</button>
+
+</form>
+
+</div>
+
+<!-- Right Side Students -->
+  <div class="students-container">
+
+    <h2>Registered Students</h2>
+
+    <div id="studentsList"></div>
+
+  </div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

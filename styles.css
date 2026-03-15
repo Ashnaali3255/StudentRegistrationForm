@@ -1,0 +1,169 @@
+body{
+
+font-family: Arial, sans-serif;
+margin:0;
+padding:40px;
+min-height:100vh;
+
+/* Background Image */
+
+background-image: url("https://thumbs.dreamstime.com/b/attractive-student-blond-hair-writing-notes-using-laptop-sitting-desk-concept-technology-distance-learning-214827257.jpg");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+
+/* Layout */
+
+display:flex;
+justify-content:center;
+align-items:center;
+gap:40px;
+
+}
+
+/* Glass Form */
+
+.container{
+
+background: rgba(255,255,255,0.15);
+backdrop-filter: blur(10px);
+-webkit-backdrop-filter: blur(10px);
+
+padding:30px;
+border-radius:12px;
+width:380px;
+
+box-shadow:0 8px 30px rgba(0,0,0,0.3);
+
+color:white;
+
+}
+
+h1{
+text-align:center;
+margin-bottom:20px;
+}
+
+.form-group{
+margin-bottom:15px;
+}
+
+input{
+
+width:100%;
+padding:10px;
+margin-top:5px;
+
+border-radius:6px;
+border:none;
+outline:none;
+
+}
+
+.radio-group label,
+.checkbox-group label{
+
+display:flex;
+align-items:center;
+gap:6px;
+cursor:pointer;
+
+}
+
+.radio-group input,
+.checkbox-group input{
+
+width:auto;
+margin:0;
+
+}
+
+button{
+
+width:100%;
+padding:12px;
+background:#007BFF;
+border:none;
+color:white;
+font-size:16px;
+border-radius:6px;
+cursor:pointer;
+margin-top:10px;
+
+transition:0.3s;
+
+}
+
+button:hover{
+background:#0056b3;
+}
+
+/* Registered Students Section */
+
+.students-container{
+
+width:380px;
+
+background: rgba(255,255,255,0.15);
+backdrop-filter: blur(10px);
+-webkit-backdrop-filter: blur(10px);
+
+padding:25px;
+border-radius:12px;
+
+box-shadow:0 8px 30px rgba(0,0,0,0.3);
+
+color:white;
+
+}
+
+.students-container h2{
+text-align:center;
+}
+
+/* Student Cards */
+
+.student-card{
+
+background: rgba(255,255,255,0.25);
+padding:15px;
+border-radius:8px;
+margin-top:12px;
+
+backdrop-filter: blur(6px);
+
+position:relative;
+
+}
+
+.delete-btn{
+
+position:absolute;
+top:10px;
+right:10px;
+
+background:rgba(255,0,0,0.8);
+border:none;
+
+width:32px;
+height:32px;
+
+border-radius:50%;
+color:white;
+
+cursor:pointer;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+font-size:14px;
+
+}
+
+.delete-btn:hover{
+
+background:#cc0000;
+transform:scale(1.1);
+
+}
